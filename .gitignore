@@ -1,0 +1,5 @@
+programm/
+ausgabe/
+meine-texte/*
+!meine-texte/LIESMICH.md
+.DS_Store

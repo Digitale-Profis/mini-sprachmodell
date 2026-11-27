@@ -1,0 +1,5 @@
+# Diese Satzanfänge schreibt das Modell an jedem Haltepunkt weiter, eine Zeile je Satzanfang.
+# Ersetze sie durch Anfänge, die zu deinen Texten passen. Zeilen mit # werden ignoriert.
+Zum Abendessen gibt es heute
+Künstliche Intelligenz ist
+Ein Sprachmodell
